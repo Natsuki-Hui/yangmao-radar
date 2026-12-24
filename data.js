@@ -1,0 +1,28 @@
+// 数据核实日期：2026-12-24。领取前以官方页面为准。
+window.SITE_DATA = {
+  verifiedAt: "2026-12-24",
+  items: [
+    // ===== 羊毛福利 =====
+    {id:"epic-fortune",section:"yangmao",category:"免费游戏",name:"Epic 假日神秘游戏 8：Fortune Seller",benefit:"免费领取并永久入库（原价约 $6.99）",condition:"Epic 账号登录领取，建议开启双重验证",deadline:"2026-12-24T16:00:00Z",url:"https://store.epicgames.com/free-games",verified:"2026-12-24",tag:"今日截止"},
+    {id:"epic-mystery9",section:"yangmao",category:"免费游戏",name:"Epic 假日神秘游戏 9（12月24日揭晓）",benefit:"24 小时免费领取，领到永久入库；假日特卖持续到 2027-01-07",condition:"Epic 账号；每天 16:00 UTC 换一款，错过不能补领",deadline:"2026-12-25T16:00:00Z",url:"https://store.epicgames.com/free-games",verified:"2026-12-24",tag:"每日一款"},
+    {id:"steam-winter",section:"yangmao",category:"购物优惠",name:"Steam 冬季特卖 2026",benefit:"全店折扣，含 90% 以上折扣专区；Steam 大奖投票到 1月2日",condition:"Steam 账号；折扣由发行商定，以商店页为准",deadline:"2027-01-04T18:00:00Z",url:"https://store.steampowered.com",verified:"2026-12-24"},
+    {id:"gog-winter",section:"yangmao",category:"购物优惠",name:"GOG 冬季特卖",benefit:"8000+ 款折扣（最高约 95%），《博德之门3》-35% 为 GOG 史低",condition:"GOG 账号；DRM-free",deadline:"2027-01-03T08:00:00Z",url:"https://www.gog.com",verified:"2026-12-24"},
+    {id:"ua-topline",section:"yangmao",category:"软件限免",name:"Universal Audio Topline Vocal Tune 限免",benefit:"原价 $99 人声修音插件免费领，含 Native + DSP 双版本，无需 UA 硬件",condition:"免费 UA 账号领取，UA Connect 安装；需 iLok 激活",deadline:"2027-01-01T07:59:00Z",url:"https://help.uaudio.com/hc/en-us/articles/56829508657428-FAQ-Topline-Vocal-Tune-Giveaway",verified:"2026-12-24",tag:"限免"},
+    {id:"mcd-1plus1",section:"yangmao",category:"购物优惠",name:"麦当劳「超牛1+1」免费领券",benefit:"App/小程序免费领券，汉堡两件套 ¥14.9 起（消费需付费）",condition:"麦当劳注册会员；券限指定日期核销，中国大陆部分餐厅",deadline:"2026-12-31T15:59:00Z",url:"https://www.mcdonalds.com.cn/news/20261214-Burger-2pcs/",verified:"2026-12-24"},
+    {id:"prime-gaming-dec",section:"yangmao",category:"免费游戏",name:"Prime Gaming（Luna）12月免费游戏",benefit:"6 款 PC 游戏领了永久保留：Bloodshed、战锤40K 星际战士大师版、ABRISS、The Coma 2B、Unrailed!、Construction Simulator 3（12月29日）",condition:"需有效 Amazon Prime 会员；Epic/GOG 兑换；各游戏截止以 Luna 页面为准",deadline:null,url:"https://luna.amazon.com/claims",verified:"2026-12-24"},
+    {id:"github-student",section:"yangmao",category:"开发者福利",name:"GitHub Student Developer Pack",benefit:"GitHub Pro、Copilot Student、Codespaces、$100 Azure 额度、JetBrains 等 80+ 伙伴权益",condition:"13 岁以上在读学生，学校邮箱或在读证明验证",deadline:null,url:"https://education.github.com/pack",verified:"2026-12-24"},
+    {id:"jetbrains-student",section:"yangmao",category:"软件限免",name:"JetBrains 学生免费授权",benefit:"全家桶 IDE 免费 1 年，在读期间可年年续",condition:"一年以上全日制在读；学校邮箱 / ISIC / GitHub 学生包验证；非商业用途",deadline:null,url:"https://www.jetbrains.com/academy/student-pack/?s=full",verified:"2026-12-24"},
+    {id:"qoder-new",section:"yangmao",category:"AI会员试用",name:"Qoder CN 新用户福利",benefit:"注册领 300 Credits、2 周免费试用；订阅用户每日可领 100 Credits",condition:"Qoder CN 个人版新用户；以活动页当期规则为准",deadline:null,url:"https://www.qoder.cn/activities",verified:"2026-12-24"},
+    // ===== Token 福利 =====
+    {id:"gemini-free",section:"token",category:"免费API层级",name:"Google Gemini API 免费层",benefit:"Flash / Flash-Lite 等模型输入输出免费（有速率限制，按项目计）",condition:"Google 账号在 AI Studio 建 Key，无需绑卡；中国大陆不在支持地区名单",deadline:null,url:"https://aistudio.google.com",verified:"2026-12-24"},
+    {id:"groq-free",section:"token",category:"免费API层级",name:"Groq API 免费计划",benefit:"gpt-oss-120b / 20b、Qwen3.8-27B 等：10 次/分钟、100 次/天、20万 tokens/天（2026-12 下调后）",condition:"注册 GroqCloud，无需支付方式；限额按组织计",deadline:null,url:"https://console.groq.com",verified:"2026-12-24"},
+    {id:"openrouter-free",section:"token",category:"免费API层级",name:"OpenRouter :free 模型",benefit:"带 :free 后缀模型零 token 费；20 次/分钟、50 次/天（累计购 $10 额度后 1000 次/天）",condition:"注册建 Key，无需绑卡；免费模型阵容经常轮换",deadline:null,url:"https://openrouter.ai",verified:"2026-12-24"},
+    {id:"zhipu-flash",section:"token",category:"免费API层级",name:"智谱 GLM Flash 免费模型",benefit:"GLM-4.7-Flash（200K）、GLM-4.6V-Flash 等输入输出标价「免费」",condition:"智谱开放平台注册建 Key；免费口径以官方定价页为准",deadline:null,url:"https://bigmodel.cn",verified:"2026-12-24"},
+    {id:"siliconflow-free",section:"token",category:"免费API层级",name:"硅基流动 SiliconFlow 免费模型",benefit:"官方价格页标 0 元模型：向量 bge-m3、重排、翻译、OCR、Kolors 生图等（名单会变）",condition:"需实名认证；免费模型限流固定，充值不放宽",deadline:null,url:"https://cloud.siliconflow.cn",verified:"2026-12-24"},
+    {id:"aliyun-bailian",section:"token",category:"新人额度",name:"阿里云百炼新人免费 Tokens",benefit:"每款模型约 100 万 Token，70+ 款合计超 7000 万（各模型独立不互通），有效期 90 天",condition:"实名认证 + 华北2（北京）地域开通自动发放；记得开「用完即停」防扣费",deadline:null,url:"https://bailian.console.aliyun.com",verified:"2026-12-24",tag:"大额"},
+    {id:"tencent-tokenhub",section:"token",category:"新人额度",name:"腾讯云 TokenHub 新人体验包",benefit:"语言模型每个 100 万 Tokens，有效期 1 年",condition:"腾讯云主账号限领一次；本期活动截至 2026-12-31",deadline:"2026-12-31T15:59:00Z",url:"https://www.tencentcloud.com/zh/document/product/1300/80423",verified:"2026-12-24",tag:"年底截止"},
+    {id:"cloudflare-workers-ai",section:"token",category:"免费API层级",name:"Cloudflare Workers AI 免费额度",benefit:"每天 10,000 Neurons 免费，00:00 UTC 重置；免费计划超额直接报错不扣费",condition:"Cloudflare 账号；部分新模型需付费计划",deadline:null,url:"https://developers.cloudflare.com/workers-ai/platform/pricing/",verified:"2026-12-24"},
+    {id:"cerebras-trial",section:"token",category:"试用额度",name:"Cerebras 新账号试用额度",benefit:"$5 试用额度，30 天有效；gpt-oss-120b 试用限 5 次/分钟、100万 tokens/天",condition:"需添加并验证支付方式才发放；无永久免费层，注意到期/用完即停",deadline:null,url:"https://cloud.cerebras.ai",verified:"2026-12-24"},
+    {id:"nvidia-nim",section:"token",category:"试用额度",name:"NVIDIA NIM API 免费试用",benefit:"build.nvidia.com 托管模型免费调用（限速，官方未公布具体值），OpenAI 兼容接口",condition:"免费 NVIDIA 开发者账号；仅限原型/测试，生产需 AI Enterprise 授权",deadline:null,url:"https://build.nvidia.com",verified:"2026-12-24"}
+  ]
+};
