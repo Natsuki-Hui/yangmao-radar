@@ -136,14 +136,39 @@ footer p{color:var(--faint);font-size:13px;max-width:760px;line-height:1.75}
 .foot-brand{margin-top:14px;font-size:12px;letter-spacing:.3em;color:var(--faint);font-weight:600}
 @media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){
+  html,body{overflow-x:clip}
+  body{-webkit-tap-highlight-color:transparent}
   .wrap{padding:0 16px}
-  .hero{padding:42px 0 28px}
+  .hero{padding:38px 0 24px}
+  .brand{gap:12px}
   .brand h1{font-size:27px}.logo{width:38px;height:38px}
   .live{display:none}
-  .lede{font-size:15px}.br-d{display:none}
-  .grid{grid-template-columns:1fr}
-  .stat{padding:16px}.stat b{font-size:25px}
-  .search{flex:1 1 100%;margin-left:0}
-  .tabs{flex:1 1 100%}
+  .lede{margin-top:20px;font-size:15px}.br-d{display:none}
+  .stats{gap:10px;margin-top:24px}
+  .grid,.hot-grid{grid-template-columns:1fr}
+  .stat{padding:15px 16px}.stat b{font-size:24px}
+  /* 粘性工具栏：分类 chips 单行横滑，避免占半屏 */
+  .toolbar{padding:10px 0}
+  .tool-row{gap:10px}
+  .tabs{flex:1 1 100%;-webkit-overflow-scrolling:touch}
+  .tabs button{min-height:40px;padding:8px 14px}
+  .search{flex:1 1 100%;margin-left:0;min-width:0;min-height:44px;padding:10px 16px}
+  .search input{font-size:16px} /* ≥16px 防 iOS 聚焦自动缩放 */
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    margin:10px -16px 0;padding:2px 16px}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;min-height:40px;padding:8px 14px;white-space:nowrap}
+  main{padding:26px 0 10px}
+  section{margin-bottom:34px}
+  .sec-head{flex-wrap:wrap;gap:4px 12px}
+  .card{padding:18px}
+  .card h3{font-size:16px;overflow-wrap:anywhere}
+  .benefit,.meta{overflow-wrap:anywhere}
+  .card-top{flex-wrap:wrap}
+  .go{display:grid;place-items:center;min-height:44px}
+  .icon-btn{width:44px;min-height:44px}
+  .rem{flex-wrap:wrap;padding:14px 16px}
+  .rem button{min-height:40px}
+  footer{padding:28px 0 calc(36px + env(safe-area-inset-bottom))}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
