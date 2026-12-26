@@ -76,8 +76,8 @@
       <h2><span class="sec-bar"></span><span id="listTitle">全部福利</span></h2>
       <p id="listCount"></p>
     </div>
-    <div id="skeleton" class="grid" aria-hidden="true"></div>
     <div id="grid" class="grid"></div>
+    <div id="sentinel" class="sentinel" hidden>加载更多…</div>
     <div id="empty" class="empty" hidden>
       <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".4"/><circle cx="24" cy="24" r="10" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".4"/><circle cx="24" cy="24" r="2.4" fill="currentColor" opacity=".6"/></svg>
       <p>雷达范围内没有符合条件的福利</p>
@@ -93,6 +93,7 @@
   </div>
 </footer>
 
+<noscript><p style="text-align:center;padding:40px">需要启用 JavaScript 才能浏览福利列表。</p></noscript>
 <script src="data.js"></script>
 <script src="app.js"></script>
 </body>
